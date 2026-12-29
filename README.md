@@ -2,9 +2,9 @@
 
 Traffic lights can't see traffic. This project gives them eyes: it reads about 50 live public CCTV cameras, models the traffic on real London streets, and runs two copies of the same city side by side, one with fixed-time signals and one with AI signals.
 
-[![Preview: cameras, two cities, breakdown detection, ambulance and results](docs/images/preview.gif)](docs/demo.mp4)
+[![Preview: cameras, two cities, breakdown detection, ambulance and results](docs/images/preview.gif)](https://cdn.jsdelivr.net/gh/Abubakrog/urban-traffic@main/docs/demo.mp4)
 
-**[Watch the one-minute demo video](docs/demo.mp4)** (with sound)
+**[Watch the one-minute demo video](https://cdn.jsdelivr.net/gh/Abubakrog/urban-traffic@main/docs/demo.mp4)** (with sound), or [download it](docs/demo.mp4).
 
 ## Results
 
@@ -21,11 +21,20 @@ These are simulation results. Nothing here controls a real traffic light.
 
 ## What it does
 
-| | |
-|---|---|
-| ![Five camera views with vehicles outlined](docs/images/cameras.jpg) **Live cameras.** Vehicles are detected and tracked in Transport for London (TfL) clips. | ![Split map of fixed timing and AI signals](docs/images/two-cities.jpg) **Fair comparison.** The same streets and the same traffic, under two sets of signals. |
-| ![Map with a blockage label on Stockwell Road](docs/images/breakdown.jpg) **Breakdown detection.** The system finds a blocked road by itself and sends drivers around it. | ![Ambulance route with the lights ahead turning green](docs/images/ambulance.jpg) **Ambulance priority.** Lights turn green ahead of the ambulance and queues clear before it arrives. |
-| ![Map with the 15-minute forecast selected](docs/images/forecast.jpg) **Jam forecast.** Congestion 5, 10 and 15 minutes ahead. | ![Three routes drawn across the map](docs/images/routes.jpg) **Alternative routes.** Up to three different ways, ranked on current and forecast speeds. |
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/cameras.jpg" alt="Five camera views with vehicles outlined"><br><b>Live cameras.</b> Vehicles are detected and tracked in Transport for London (TfL) clips.</td>
+<td width="50%" valign="top"><img src="docs/images/two-cities.jpg" alt="Split map of fixed timing and AI signals"><br><b>Fair comparison.</b> The same streets and the same traffic, under two sets of signals.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/breakdown.jpg" alt="Map with a blockage label on Stockwell Road"><br><b>Breakdown detection.</b> The system finds a blocked road by itself and sends drivers around it.</td>
+<td width="50%" valign="top"><img src="docs/images/ambulance.jpg" alt="Ambulance route with the lights ahead turning green"><br><b>Ambulance priority.</b> Lights turn green ahead of the ambulance and queues clear before it arrives.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/forecast.jpg" alt="Map with the 15-minute forecast selected"><br><b>Jam forecast.</b> Congestion 5, 10 and 15 minutes ahead.</td>
+<td width="50%" valign="top"><img src="docs/images/routes.jpg" alt="Three routes drawn across the map"><br><b>Alternative routes.</b> Up to three different ways, ranked on current and forecast speeds.</td>
+</tr>
+</table>
 
 ## Run it
 
