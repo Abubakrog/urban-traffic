@@ -1,0 +1,23 @@
+# local packages, caches, editor and agent settings
+.pkgs/
+.venv/
+__pycache__/
+.claude/
+skills-lock.json
+*.log
+.env*
+
+# downloaded or rebuilt automatically
+models/*.pt
+data/net/static.pkl
+data/vision/
+data/train/
+data/raw/osm/
+data/raw/*.osm
+data/raw/*.xml
+data/raw/*.txt
+data/raw/las.json
+data/raw/context.json
+
+# video working files (the finished video is in docs/)
+brag-output/

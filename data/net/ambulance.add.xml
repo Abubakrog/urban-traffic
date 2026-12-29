@@ -1,0 +1,4 @@
+<additional>
+  <!-- Blue-light driving, identical in both modes: may cross a red light at up to 5 m/s after the junction clears -->
+  <vType id="ambulance" vClass="emergency" length="6.5" accel="3.2" speedFactor="1.4" speedDev="0" minGap="1.5" jmDriveAfterRedTime="600" jmDriveRedSpeed="5" jmIgnoreKeepClearTime="0" jmTimegapMinor="0.5" jmIgnoreFoeProb="0.3" jmIgnoreFoeSpeed="4" lcStrategic="2" lcSpeedGain="4"/>
+</additional>

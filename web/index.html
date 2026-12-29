@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>South London traffic control</title><link rel="stylesheet" href="style.css?v=3"></head>
+<body>
+<header>
+  <h1>South London traffic control</h1>
+  <label class="pick"><span>Traffic</span><select id="scen"></select></label>
+  <div class="seg" id="world" role="group" aria-label="Which signals to show"><button data-v="ai" aria-pressed="true">AI signals</button><button data-v="fixed" aria-pressed="false">Fixed timing</button></div>
+  <div class="clock"><b id="clock">--:--</b><button id="pause" aria-label="Pause">Pause</button><label><span class="vh">Speed</span><select id="speed"><option value="1">1× speed</option><option value="4" selected>4× speed</option><option value="8">8× speed</option><option value="12">12× speed</option></select></label></div>
+</header>
+<main>
+  <section id="stage" aria-label="City map">
+    <canvas id="base"></canvas><canvas id="top"></canvas>
+    <div id="veil"><p id="veilt">Connecting…</p><div class="bar"><i></i></div><p class="sub" id="veils">Filling the streets with traffic before the clock starts.</p></div>
+    <div id="hint" hidden></div>
+    <div id="card" hidden></div>
+    <div class="mapctl"><div class="seg" id="layer" role="group" aria-label="Map shows"><button data-v="0" aria-pressed="true">Now</button><button data-v="5">In 5 min</button><button data-v="10">In 10 min</button><button data-v="15">In 15 min</button></div>
+      <div class="legend"><span><i style="background:var(--slow)"></i>Slow</span><span><i style="background:var(--jam)"></i>Jammed</span><span><i class="cam"></i>Camera</span></div></div>
+    <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button></div>
+  </section>
+  <aside>
+    <nav class="tabs" role="tablist"><button data-t="now" aria-selected="true">Overview</button><button data-t="cams">Cameras</button><button data-t="ev">Ambulance</button><button data-t="route">Routes</button><button data-t="proof">Results</button></nav>
+    <div class="pane" id="now"></div><div class="pane" id="cams" hidden></div><div class="pane" id="ev" hidden></div><div class="pane" id="route" hidden></div><div class="pane" id="proof" hidden></div>
+  </aside>
+</main>
+<script src="app.js?v=3"></script></body></html>

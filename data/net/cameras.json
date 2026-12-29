@@ -1,0 +1,572 @@
+[
+ {
+  "id": "00001.04331",
+  "name": "Kennington Oval",
+  "lat": 51.483,
+  "lon": -0.11599,
+  "view": "Kennington Oval - N/West",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04331.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04331.jpg"
+ },
+ {
+  "id": "00001.04328",
+  "name": "Vauxhall Brd Rd/Drummond Gt",
+  "lat": 51.4897,
+  "lon": -0.13145,
+  "view": "Vauxhall Bdge Rd N/B",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04328.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04328.jpg"
+ },
+ {
+  "id": "00001.04616",
+  "name": "A3 Clapham Rd/Lingham St",
+  "lat": 51.4712,
+  "lon": -0.12362,
+  "view": "North - Clapham Rd twds Stockwell Jct",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04616.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04616.jpg"
+ },
+ {
+  "id": "00001.04613",
+  "name": "A3 Clapham Rd/Stockwell Park Rd",
+  "lat": 51.4745,
+  "lon": -0.12035,
+  "view": "NORTH-A3 Clapham Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04613.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04613.jpg"
+ },
+ {
+  "id": "00001.04333",
+  "name": "Camberwell New Rd/Foxley Rd",
+  "lat": 51.4799,
+  "lon": -0.10755,
+  "view": "S/EAST-Camberwell New Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04333.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04333.jpg"
+ },
+ {
+  "id": "00001.04275",
+  "name": "Nine Elms",
+  "lat": 51.4843,
+  "lon": -0.12684,
+  "view": "Zoom-Wandsworth Rd jct Wyvil Road",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04275.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04275.jpg"
+ },
+ {
+  "id": "00001.03850",
+  "name": "Walworth Rd/Heygate St",
+  "lat": 51.4918,
+  "lon": -0.09814,
+  "view": "Zoom towards Rodney Road",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03850.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03850.jpg"
+ },
+ {
+  "id": "00001.04506",
+  "name": "Acre Lane/Coldharbour Lane",
+  "lat": 51.4614,
+  "lon": -0.11563,
+  "view": "Zoom - St Matthews Road jct",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04506.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04506.jpg"
+ },
+ {
+  "id": "00001.04610",
+  "name": "A3 Clapham Rd/Crewdson Rd",
+  "lat": 51.4793,
+  "lon": -0.11531,
+  "view": "IRID - Clapham Rd South",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04610.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04610.jpg"
+ },
+ {
+  "id": "00001.04605",
+  "name": "Kennington Pk Rd/Penton Pl",
+  "lat": 51.4902,
+  "lon": -0.10411,
+  "view": "S/West - A3 Kennington Park Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04605.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04605.jpg"
+ },
+ {
+  "id": "00001.04606",
+  "name": "Kennington Pk Rd/Braganza St",
+  "lat": 51.4868,
+  "lon": -0.10738,
+  "view": "Kennington Park Rd - Nth",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04606.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04606.jpg"
+ },
+ {
+  "id": "00001.04343",
+  "name": "Camberwell New Rd/Lotian Rd",
+  "lat": 51.4772,
+  "lon": -0.10062,
+  "view": "S/EAST-A202 Camberwell New Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04343.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04343.jpg"
+ },
+ {
+  "id": "00001.04526",
+  "name": "A23 Brixton Rd/Stockwell Rd",
+  "lat": 51.4653,
+  "lon": -0.11407,
+  "view": "A23 Brixton Rd N/B",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04526.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04526.jpg"
+ },
+ {
+  "id": "00001.03858",
+  "name": "Denmark Hill/Champion Pk",
+  "lat": 51.4671,
+  "lon": -0.09088,
+  "view": "North - Denmark Hill Jct Champion Park",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03858.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03858.jpg"
+ },
+ {
+  "id": "00001.04507",
+  "name": "Brixton Rd/Stockwell Pk",
+  "lat": 51.466,
+  "lon": -0.11345,
+  "view": "St Johns Walk",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04507.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04507.jpg"
+ },
+ {
+  "id": "00001.04256",
+  "name": "Vauxhall Cross",
+  "lat": 51.4864,
+  "lon": -0.12372,
+  "view": "SOUTH-Zoom-Bus Stn_South Lambeth Place",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04256.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04256.jpg"
+ },
+ {
+  "id": "00001.04527",
+  "name": "A23 Brixton Hill/Effra Rd",
+  "lat": 51.4606,
+  "lon": -0.11628,
+  "view": "Zoom-Effra Rd jct ST Matthews Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04527.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04527.jpg"
+ },
+ {
+  "id": "00001.04503",
+  "name": "Camberwell New Rd/Brixton Rd",
+  "lat": 51.4812,
+  "lon": -0.11065,
+  "view": "East - CNR twds Camberwell",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04503.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04503.jpg"
+ },
+ {
+  "id": "00001.04604",
+  "name": "Kennington Lane/Newington Butts",
+  "lat": 51.4914,
+  "lon": -0.10283,
+  "view": "Kennington Lane",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04604.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04604.jpg"
+ },
+ {
+  "id": "00001.04620",
+  "name": "A3 Clapham Road/B221 Bedford Road",
+  "lat": 51.4655,
+  "lon": -0.12967,
+  "view": "North - Clapham Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04620.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04620.jpg"
+ },
+ {
+  "id": "00001.04473",
+  "name": "South Lambeth Rd/Miles St",
+  "lat": 51.4826,
+  "lon": -0.12416,
+  "view": "NORTH - South Lambeth Road",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04473.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04473.jpg"
+ },
+ {
+  "id": "00001.04277",
+  "name": "Nine Elms Ln/Ponton Rd",
+  "lat": 51.4832,
+  "lon": -0.13308,
+  "view": "NORTH/EAST (twds Vauxhall Cross)",
+  "available": false,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04277.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04277.jpg"
+ },
+ {
+  "id": "00001.04486",
+  "name": "Stockwell Rd/Chantrey Rd",
+  "lat": 51.4658,
+  "lon": -0.11663,
+  "view": "SE - Stockwell Rd (Brixton Academy)",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04486.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04486.jpg"
+ },
+ {
+  "id": "00001.04534",
+  "name": "A23 Brixton Rd/Hillyard St",
+  "lat": 51.4741,
+  "lon": -0.11272,
+  "view": "NORTH-A23 Brixton Road",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04534.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04534.jpg"
+ },
+ {
+  "id": "00001.04536",
+  "name": "A23 Brixton Rd/Wynne Rd",
+  "lat": 51.4692,
+  "lon": -0.1125,
+  "view": "NORTH-A23 Brixton Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04536.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04536.jpg"
+ },
+ {
+  "id": "00001.04611",
+  "name": "A3 Clapham Rd/Caldwell St",
+  "lat": 51.4777,
+  "lon": -0.11667,
+  "view": "South - Clapham Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04611.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04611.jpg"
+ },
+ {
+  "id": "00001.04609",
+  "name": "A3 Clapham Rd/Handforth Street",
+  "lat": 51.4798,
+  "lon": -0.1145,
+  "view": "SOUTH - Clapham Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04609.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04609.jpg"
+ },
+ {
+  "id": "00001.04332",
+  "name": "Harleyford St/Ken Pk Rd",
+  "lat": 51.4823,
+  "lon": -0.11264,
+  "view": "Camberwell New Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04332.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04332.jpg"
+ },
+ {
+  "id": "00001.04485",
+  "name": "Stockwell Rd/Stockwell Ln",
+  "lat": 51.4697,
+  "lon": -0.12007,
+  "view": "SOUTH - Stockwell Rd twds Brixton",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04485.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04485.jpg"
+ },
+ {
+  "id": "00001.03825",
+  "name": "Camberwell Rd/Albany Rd",
+  "lat": 51.4824,
+  "lon": -0.0946,
+  "view": "Zoom north twds East Street",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03825.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03825.jpg"
+ },
+ {
+  "id": "00001.04505",
+  "name": "Brixton Rd/Island Place",
+  "lat": 51.4783,
+  "lon": -0.11223,
+  "view": "SOUTH-Brixton Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04505.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04505.jpg"
+ },
+ {
+  "id": "00001.04254",
+  "name": "Albert Emb/Tinworth St",
+  "lat": 51.4902,
+  "lon": -0.12259,
+  "view": "Millbank jnct (zoom)",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04254.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04254.jpg"
+ },
+ {
+  "id": "00001.04607",
+  "name": "Kennington Pk Rd/Kennington Rd",
+  "lat": 51.485,
+  "lon": -0.1092,
+  "view": "NTH/EAST-Kennington Park Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04607.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04607.jpg"
+ },
+ {
+  "id": "00001.04335",
+  "name": "Camberwell N/Rd/Camberwell Pas",
+  "lat": 51.4749,
+  "lon": -0.09507,
+  "view": "WEST-A202 Camberwell New Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04335.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04335.jpg"
+ },
+ {
+  "id": "00001.03856",
+  "name": "Denmark Hill/Love Walk",
+  "lat": 51.4712,
+  "lon": -0.09306,
+  "view": "North ZOOM",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03856.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03856.jpg"
+ },
+ {
+  "id": "00001.04304",
+  "name": "Kennington Ln/Vauxhall St",
+  "lat": 51.4868,
+  "lon": -0.11677,
+  "view": "EAST-Kennington Ln Jnc. Vauxhall St",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04304.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04304.jpg"
+ },
+ {
+  "id": "00001.04303",
+  "name": "Kennington Lane/Kennington Rd",
+  "lat": 51.4884,
+  "lon": -0.11116,
+  "view": "NORTH - Kennington Road / Kennington Lane",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04303.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04303.jpg"
+ },
+ {
+  "id": "00001.04329",
+  "name": "Harleyford Rd/Vauxhall Grove",
+  "lat": 51.4854,
+  "lon": -0.12036,
+  "view": "SouthEast-Harleyford Rd twds Oval",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04329.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04329.jpg"
+ },
+ {
+  "id": "00001.04255",
+  "name": "Albert Emb/Glasshouse Wk",
+  "lat": 51.4889,
+  "lon": -0.12294,
+  "view": "Zoom - Lambeth Bridge",
+  "available": false,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04255.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04255.jpg"
+ },
+ {
+  "id": "00001.04535",
+  "name": "A23 Brixton Rd/Ingleton St",
+  "lat": 51.4714,
+  "lon": -0.11265,
+  "view": "A23 Brixton Rd south",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04535.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04535.jpg"
+ },
+ {
+  "id": "00001.04276",
+  "name": "Nine Elms Ln/Wandsworth Rd",
+  "lat": 51.4848,
+  "lon": -0.12858,
+  "view": "Zoom - Vauxhall Cross SW corner",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04276.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04276.jpg"
+ },
+ {
+  "id": "00001.04476",
+  "name": "South Lambeth Rd/Parry St",
+  "lat": 51.4843,
+  "lon": -0.12288,
+  "view": "Zoom-Kennington Lane jct",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04476.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04476.jpg"
+ },
+ {
+  "id": "00001.04618",
+  "name": "A3 Clapham Road/Mayflower Road",
+  "lat": 51.4678,
+  "lon": -0.12808,
+  "view": "Zoom - Bedford Road jct",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04618.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04618.jpg"
+ },
+ {
+  "id": "00001.04477",
+  "name": "Stockwell Rd By Clapham Rd",
+  "lat": 51.472,
+  "lon": -0.12219,
+  "view": "Clapham Rd/ Sth Lambeth Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04477.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04477.jpg"
+ },
+ {
+  "id": "00001.04523",
+  "name": "A23 Brixton Rd/Vassell Rd",
+  "lat": 51.4765,
+  "lon": -0.11232,
+  "view": "North (A23 twds Kennington)",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04523.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04523.jpg"
+ },
+ {
+  "id": "00001.04608",
+  "name": "A3 Clapham Rd/Elias Place",
+  "lat": 51.4808,
+  "lon": -0.11356,
+  "view": "NORTH - Clapham Rd/Kennington Pk Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04608.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04608.jpg"
+ },
+ {
+  "id": "00001.04336",
+  "name": "Camberwell Ch St/Grove Ln",
+  "lat": 51.4739,
+  "lon": -0.09045,
+  "view": "East (towards Peckham)",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04336.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04336.jpg"
+ },
+ {
+  "id": "00001.04345",
+  "name": "Kenington Pk Rd/Kennington Oval",
+  "lat": 51.4824,
+  "lon": -0.11208,
+  "view": "North - A3 twds Elephant",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04345.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04345.jpg"
+ },
+ {
+  "id": "00001.04621",
+  "name": "A3 Clapham High St/Aristotle Rd",
+  "lat": 51.4644,
+  "lon": -0.13142,
+  "view": "Zoom - Clapham High Street shopping area",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04621.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04621.jpg"
+ },
+ {
+  "id": "00001.04614",
+  "name": "A3 Clapham Rd/Stockwell Rd/Landsdowne Way",
+  "lat": 51.475,
+  "lon": -0.11953,
+  "view": "SOUTH - A3 Clapham Rd",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04614.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04614.jpg"
+ },
+ {
+  "id": "00001.04324",
+  "name": "Vauxhall B Rd N Rampayne St",
+  "lat": 51.4903,
+  "lon": -0.13315,
+  "view": "SE - Vauxhall Bridge",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04324.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04324.jpg"
+ },
+ {
+  "id": "00001.04305",
+  "name": "Kennington Ln/Chester Way",
+  "lat": 51.4899,
+  "lon": -0.10798,
+  "view": "S/WEST - Kennington Ln",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04305.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04305.jpg"
+ },
+ {
+  "id": "00001.04338",
+  "name": "Camberwell Ch St/Camberwell Grn",
+  "lat": 51.4742,
+  "lon": -0.09223,
+  "view": "Wren Road",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04338.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04338.jpg"
+ },
+ {
+  "id": "00001.04339",
+  "name": "Camberwell New Rd/Vassall Rd",
+  "lat": 51.4784,
+  "lon": -0.10381,
+  "view": "SW - Vassall Road",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04339.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04339.jpg"
+ },
+ {
+  "id": "00001.04300",
+  "name": "Kennington Lane",
+  "lat": 51.4862,
+  "lon": -0.1219,
+  "view": "Zoom-Parry St jct",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04300.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04300.jpg"
+ },
+ {
+  "id": "00001.04500",
+  "name": "Kennington Rd/Kennington Grn",
+  "lat": 51.4855,
+  "lon": -0.11138,
+  "view": "SE - Kennington Rd",
+  "available": false,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04500.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04500.jpg"
+ },
+ {
+  "id": "00001.04474",
+  "name": "South Lambeth Rd/Tradescant Rd",
+  "lat": 51.4789,
+  "lon": -0.12365,
+  "view": "Zoom-Thorne Road jct",
+  "available": true,
+  "video": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04474.mp4",
+  "image": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04474.jpg"
+ }
+]
